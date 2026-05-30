@@ -1,0 +1,2 @@
+# Kral
+Bişey yok
